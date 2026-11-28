@@ -14,3 +14,7 @@ schemathesis-report/
 .schemathesis/
 .hypothesis/
 pacts/
+
+# Python bytecode
+__pycache__/
+*.pyc

@@ -25,6 +25,8 @@ systems under test, and a Bruno collection runs alongside it. This repository al
 [toolbox](https://nailkarimov.github.io/api-test-automation/toolbox.html) and
 [testing map](https://nailkarimov.github.io/api-test-automation/testing-map.html).
 
+## At a glance
+
 |                        |                                                                                                                                                                                                                                                                                                                                                                                       |
 | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **System under test**  | OpenWeather API (third-party, live data); Swagger Petstore v3 in a private container; Rick and Morty GraphQL API (third-party)                                                                                                                                                                                                                                                        |
