@@ -1,0 +1,6 @@
+GET http://localhost:8090/api/v3/pet/1795921563982979
+Query: {}
+Status: 200 (5 ms)
+Content-Type: application/json
+Body:
+{"id":1795921563982979,"name":"renamed","photoUrls":[],"tags":[],"status":"pending"}
