@@ -1,6 +1,0 @@
-GET https://api.openweathermap.org/data/2.5/weather?q=Riga&appid=***
-Query: {"appid":"***"}
-Status: 200 (37 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"coord":{"lon":24.0833,"lat":57},"weather":[{"id":800,"main":"Clear","description":"clear sky","icon":"01n"}],"base":"stations","main":{"temp":268.19,"feels_like":261.31,"temp_min":268.19,"temp_max":268.19,"pressure":1036,"humidity":86,"sea_level":1036,"grnd_level":1035},"visibility":10000,"wind":{"speed":6.17,"deg":180},"clouds":{"all":0},"dt":1796008006,"sys":{"type":1,"id":1876,"country":"LV","sunrise":1796020481,"sunset":1796046611},"timezone":7200,"id":456173,"name":"Rīga","cod":200}
