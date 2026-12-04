@@ -1,0 +1,6 @@
+POST http://localhost:8090/api/v3/pet/1796353589867574?name=renamed&status=pending
+Query: {"name":"renamed","status":"pending"}
+Status: 200 (13 ms)
+Content-Type: application/json
+Body:
+{"id":1796353589867574,"name":"renamed","photoUrls":[],"tags":[],"status":"pending"}

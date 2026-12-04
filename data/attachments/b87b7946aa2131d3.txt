@@ -1,0 +1,6 @@
+GET https://api.openweathermap.org/data/2.5/air_pollution?lat=56.9496&lon=24.1052&appid=***
+Query: {"lat":"56.9496","lon":"24.1052","appid":"***"}
+Status: 200 (177 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"coord":{"lon":24.115,"lat":56.9476},"list":[{"main":{"aqi":2},"components":{"co":153.42,"no":0,"no2":2.34,"o3":67.25,"so2":0.39,"pm2_5":1.35,"pm10":2.14,"nh3":0.11},"dt":1796353454}]}

@@ -1,6 +1,0 @@
-GET https://api.openweathermap.org/data/2.5/forecast?lat=56.9496&lon=24.1052&cnt=1&lang=de&appid=***
-Query: {"lat":"56.9496","lon":"24.1052","cnt":"1","lang":"de","appid":"***"}
-Status: 200 (61 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"cod":"200","message":0,"cnt":1,"list":[{"dt":1796277600,"main":{"temp":273.71,"feels_like":269.57,"temp_min":273.71,"temp_max":274.91,"pressure":1021,"sea_level":1021,"grnd_level":1019,"humidity":99,"temp_kf":-1.2,"dew_point":273.57},"weather":[{"id":500,"main":"Rain","description":"Leichter Regen","icon":"10n"}],"clouds":{"all":100},"wind":{"speed":3.97,"deg":222,"gust":7.14},"visibility":3750,"pop":1,"rain":{"3h":2.44},"sys":{"pod":"n"},"dt_txt":"2026-12-03 06:00:00"}],"city":{"id":6615326,"name":"Riga","coord":{"lat":56.9496,"lon":24.1052},"country":"LV","population":2000,"timezone":7200,"sunrise":1796279966,"sunset":1796305651}}

@@ -1,0 +1,7 @@
+POST http://localhost:8090/api/v3/pet
+Query: {}
+Request body: {"id":1796353590474229}
+Status: 200 (16 ms)
+Content-Type: application/json
+Body:
+{"id":1796353590474229,"photoUrls":[],"tags":[]}
