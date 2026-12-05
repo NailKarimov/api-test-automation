@@ -1,0 +1,7 @@
+POST http://localhost:8090/api/v3/user
+Query: {}
+Request body: {"id":1796439930463617,"username":"qa_user_1796439930463617","email":"qa@example.com"}
+Status: 200 (10 ms)
+Content-Type: application/json
+Body:
+{"id":1796439930463617,"username":"qa_user_1796439930463617","email":"qa@example.com","userStatus":0}

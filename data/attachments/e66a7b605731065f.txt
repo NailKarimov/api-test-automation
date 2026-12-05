@@ -1,0 +1,6 @@
+GET https://api.openweathermap.org/data/2.5/weather?lat=-90&lon=0&appid=***
+Query: {"lat":"-90","lon":"0","appid":"***"}
+Status: 200 (159 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"coord":{"lon":0,"lat":-90},"weather":[{"id":600,"main":"Snow","description":"light snow","icon":"13n"}],"base":"stations","main":{"temp":254.48,"feels_like":247.48,"temp_min":254.48,"temp_max":254.48,"pressure":1000,"humidity":95,"sea_level":1000,"grnd_level":699},"visibility":161,"wind":{"speed":8.46,"deg":261,"gust":13.11},"snow":{"1h":0.25},"clouds":{"all":100},"dt":1796439926,"sys":{"sunrise":0,"sunset":0},"timezone":46800,"id":0,"name":"","cod":200}
