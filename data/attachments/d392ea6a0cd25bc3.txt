@@ -1,6 +1,0 @@
-GET https://api.openweathermap.org/data/2.5/forecast?lat=56.9496&lon=24.1052&cnt=1&appid=***
-Query: {"lat":"56.9496","lon":"24.1052","cnt":"1","appid":"***"}
-Status: 200 (40 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"cod":"200","message":0,"cnt":1,"list":[{"dt":1796536800,"main":{"temp":276.21,"feels_like":273,"temp_min":276.21,"temp_max":276.4,"pressure":1031,"sea_level":1031,"grnd_level":1030,"humidity":94,"temp_kf":-0.19,"dew_point":275.34},"weather":[{"id":804,"main":"Clouds","description":"overcast clouds","icon":"04n"}],"clouds":{"all":99},"wind":{"speed":3.43,"deg":234,"gust":6.22},"visibility":10000,"pop":0,"sys":{"pod":"n"},"dt_txt":"2026-12-06 06:00:00"}],"city":{"id":6615326,"name":"Vecrīga","coord":{"lat":56.9496,"lon":24.1052},"country":"LV","population":2000,"timezone":7200,"sunrise":1796539450,"sunset":1796564712}}

@@ -1,6 +1,0 @@
-GET https://api.openweathermap.org/data/2.5/weather?lat=90&lon=0&appid=***
-Query: {"lat":"90","lon":"0","appid":"***"}
-Status: 200 (56 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"coord":{"lon":0,"lat":90},"weather":[{"id":804,"main":"Clouds","description":"overcast clouds","icon":"04n"}],"base":"stations","main":{"temp":265.07,"feels_like":258.07,"temp_min":265.07,"temp_max":265.07,"pressure":1014,"humidity":94,"sea_level":1014,"grnd_level":1014},"visibility":2091,"wind":{"speed":6.19,"deg":114,"gust":11.01},"clouds":{"all":100},"dt":1796526370,"sys":{"sunrise":0,"sunset":0},"timezone":0,"id":0,"name":"","cod":200}
