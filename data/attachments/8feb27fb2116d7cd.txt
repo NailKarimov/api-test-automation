@@ -1,0 +1,7 @@
+GET https://api.openweathermap.org/data/2.5/weather?lat=56.9496&lon=24.1052&mode=xml&appid=***
+Query: {"lat":"56.9496","lon":"24.1052","mode":"xml","appid":"***"}
+Status: 200 (2033 ms)
+Content-Type: application/xml; charset=utf-8
+Body:
+<?xml version="1.0" encoding="UTF-8"?>
+<current><city id="6615326" name="Vecrīga"><coord lon="24.1052" lat="56.9496"></coord><country>LV</country><timezone>7200</timezone><sun rise="2026-12-09T06:48:26" set="2026-12-09T13:43:29"></sun></city><temperature value="275.11" min="275.11" max="275.11" unit="kelvin"></temperature><feels_like value="270.89" unit="kelvin"></feels_like><humidity value="80" unit="%"></humidity><pressure value="1008" unit="hPa"></pressure><wind><speed value="4.63" unit="m/s" name="Gentle Breeze"></speed><gusts></gusts><direction value="360" code="N" name="North"></direction></wind><clouds value="100" name="overcast clouds"></clouds><visibility value="10000"></visibility><precipitation value="0.14" mode="rain" unit="1h"></precipitation><weather number="500" value="light rain" icon="10n"></weather><lastupdate value="2026-12-09T03:07:06"></lastupdate></current>
