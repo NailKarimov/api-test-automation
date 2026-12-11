@@ -1,6 +1,0 @@
-DELETE http://localhost:8090/api/v3/pet/1796872005694444
-Query: {}
-Status: 500 (10 ms)
-Content-Type: application/json
-Body:
-{"code":500,"message":"There was an error processing your request. It has been logged (ID: 6689a4fcb3b8fe1d)"}

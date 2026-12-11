@@ -1,0 +1,6 @@
+POST http://localhost:8090/api/v3/pet/1796958438123982?name=qa-pet-1796958438123982&status=sold
+Query: {"name":"qa-pet-1796958438123982","status":"sold"}
+Status: 200 (10 ms)
+Content-Type: application/json
+Body:
+{"id":1796958438123982,"category":{"id":1,"name":"Dogs"},"name":"qa-pet-1796958438123982","photoUrls":["https://example.com/photo.png"],"tags":[{"id":1,"name":"qa-tag-1796958438123982"}],"status":"sold"}
