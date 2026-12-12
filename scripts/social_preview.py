@@ -54,6 +54,7 @@ LINE = "#ccd0e0"
 SOLAR = "#b8780c"
 WIRE = "#4b47c7"
 OK = "#1f7a4d"
+CELL = "#6b3fd4"
 
 
 def font(name: str, size: int) -> ImageFont.FreeTypeFont:
@@ -100,6 +101,17 @@ def bolt(draw: ImageDraw.ImageDraw, cx: int, cy: int, h: int, colour: str) -> No
     draw.polygon(points, fill=colour)
 
 
+def battery(draw: ImageDraw.ImageDraw, cx: int, cy: int, h: int, colour: str) -> None:
+    """A cell standing upright, charged to the line where this project stops charging it."""
+    w = int(h * 0.56)
+    left, top, right, bottom = cx - w // 2, cy - h // 2, cx + w // 2, cy + h // 2
+    cap = int(w * 0.34)
+    draw.rounded_rectangle([cx - cap // 2, top - 16, cx + cap // 2, top + 6], radius=5, fill=colour)
+    draw.rounded_rectangle([left, top, right, bottom], radius=16, outline=colour, width=8)
+    full = top + int(h * 0.30)  # charged to the full line, not to the brim
+    draw.rounded_rectangle([left + 16, full, right - 16, bottom - 16], radius=8, fill=colour)
+
+
 def card(path: pathlib.Path, *, repo: str, line: str, stats: list[tuple[str, str]], accent: str, mark: str) -> None:
     image = Image.new("RGB", (W, H), BG)
     draw = ImageDraw.Draw(image)
@@ -131,6 +143,8 @@ def card(path: pathlib.Path, *, repo: str, line: str, stats: list[tuple[str, str
 
     if mark == "sun":
         sun(draw, W - 190, 210, 54, accent)
+    elif mark == "battery":
+        battery(draw, W - 190, 215, 180, accent)
     else:
         bolt(draw, W - 190, 205, 170, accent)
 
@@ -154,6 +168,14 @@ CARDS = {
         "stats": [("135", "tests"), ("38/38", "planted bugs caught"), ("0.8 %", "bought from the grid")],
         "accent": SOLAR,
         "mark": "sun",
+    },
+    "battery-can": {
+        "repo": "battery-can-testing",
+        "line": "A battery pack, its BMS and the charger that is supposed to obey it, with the cost of not "
+        "obeying measured in amp-seconds and millivolts.",
+        "stats": [("97", "tests on three links"), ("37/37", "planted bugs caught"), ("2.8 kA\u00b7s", "when nobody listens")],
+        "accent": CELL,
+        "mark": "battery",
     },
     "solar-inverter": {
         "repo": "solar-inverter-testing",
