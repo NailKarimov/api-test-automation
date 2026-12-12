@@ -1,7 +1,0 @@
-POST http://localhost:8090/api/v3/store/order
-Query: {}
-Request body: {"id":1796958438385369,"petId":1,"quantity":1,"shipDate":"2026-12-11T03:07:18.385Z","status":"placed","complete":false}
-Status: 200 (7 ms)
-Content-Type: application/json
-Body:
-{"id":1796958438385369,"petId":1,"quantity":1,"shipDate":"2026-12-11T03:07:18.385+00:00","status":"placed","complete":false}
