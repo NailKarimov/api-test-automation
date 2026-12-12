@@ -1,0 +1,6 @@
+POST http://localhost:8090/api/v3/pet/1797100841747831?name=qa-pet-1797100841747831&status=sold
+Query: {"name":"qa-pet-1797100841747831","status":"sold"}
+Status: 200 (5 ms)
+Content-Type: application/json
+Body:
+{"id":1797100841747831,"category":{"id":1,"name":"Dogs"},"name":"qa-pet-1797100841747831","photoUrls":["https://example.com/photo.png"],"tags":[{"id":1,"name":"qa-tag-1797100841747831"}],"status":"sold"}
