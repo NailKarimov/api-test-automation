@@ -1,0 +1,6 @@
+GET http://localhost:8090/api/v3/pet/1797304032562159
+Query: {}
+Status: 200 (6 ms)
+Content-Type: application/json
+Body:
+{"id":1797304032562159,"category":{"id":1,"name":"Dogs"},"name":"second","photoUrls":["https://example.com/photo.png"],"tags":[{"id":1,"name":"qa-tag-1797304032562159"}],"status":"available"}
