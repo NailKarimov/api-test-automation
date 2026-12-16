@@ -1,0 +1,7 @@
+POST http://localhost:8090/api/v3/store/order
+Query: {}
+Request body: {"id":1797390325653705,"petId":1,"quantity":1,"shipDate":"2026-12-16T03:05:25.653Z","status":"placed","complete":false}
+Status: 200 (9 ms)
+Content-Type: application/json
+Body:
+{"id":1797390325653705,"petId":1,"quantity":1,"shipDate":"2026-12-16T03:05:25.653+00:00","status":"placed","complete":false}
