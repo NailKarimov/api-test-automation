@@ -1,0 +1,6 @@
+GET https://api.openweathermap.org/data/2.5/weather?lat=0&lon=180&appid=***
+Query: {"lat":"0","lon":"180","appid":"***"}
+Status: 200 (37 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"coord":{"lon":180,"lat":0},"weather":[{"id":500,"main":"Rain","description":"light rain","icon":"10d"}],"base":"stations","main":{"temp":301.58,"feels_like":305.99,"temp_min":301.58,"temp_max":301.58,"pressure":1006,"humidity":78,"sea_level":1006,"grnd_level":1006},"visibility":10000,"wind":{"speed":3.22,"deg":54,"gust":3.41},"rain":{"1h":0.5},"clouds":{"all":100},"dt":1797476738,"sys":{"sunrise":1797443532,"sunset":1797487166},"timezone":43200,"id":0,"name":"","cod":200}

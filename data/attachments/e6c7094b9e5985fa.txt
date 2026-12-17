@@ -1,7 +1,0 @@
-POST http://localhost:8090/api/v3/user
-Query: {}
-Request body: {"id":1797390325681969,"username":"qa_user_1797390325681969","email":"qa@example.com"}
-Status: 200 (8 ms)
-Content-Type: application/json
-Body:
-{"id":1797390325681969,"username":"qa_user_1797390325681969","email":"qa@example.com","userStatus":0}
