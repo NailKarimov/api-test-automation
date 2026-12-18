@@ -1,6 +1,0 @@
-GET https://petstore3.swagger.io/api/v3/pet/findByStatus?status=available
-Query: {}
-Status: 200 (22 ms)
-Content-Type: application/json
-Body:
-[{"id":913045197,"name":"Smoke W1303","photoUrls":[],"tags":[],"status":"available"},{"id":3,"category":{"id":1,"name":"Dogs"},"name":"doggie","photoUrls":["ojcfojlcxtqhfldklnkjglyxbvczhohq","ojcfojlcxtqhfldklnkjglyxbvczhohq","ojcfojlcxtqhfldklnkjglyxbvczhohq"],"tags":[{"id":2280470446597680600,"name":"nwdptgthxtpviziyjfxntgggzjxjvqwv"},{"id":2280470446597680600,"name":"nwdptgthxtpviziyjfxntgggzjxjvqwv"},{"id":2280470446597680600,"name":"nwdptgthxtpviziyjfxntgggzjxjvqwv"}],"status":"available"},{"id":999,"name":"test","photoUrls":[],"tags":[],"status":"available"},{"id":99,"category":{"id":101,"name":"dogz"},"name":"fido","photoUrls":["http://fido.jpg"],"tags":[{"id":102,"name":"friendly"}],"status":"available"},{"id":15,"category":{"id":1,"name":"Dogs"},"name":"fodi","photoUrls":["http://fido.jpg"],"tags":[{"id":0,"name":"string"}],"status":"available"}]
