@@ -1,0 +1,6 @@
+GET https://api.openweathermap.org/data/2.5/weather?lat=64.145981&lon=-21.9422367&appid=***
+Query: {"lat":"64.145981","lon":"-21.9422367","appid":"***"}
+Status: 200 (245 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"coord":{"lon":-21.9422,"lat":64.146},"weather":[{"id":801,"main":"Clouds","description":"few clouds","icon":"02n"}],"base":"stations","main":{"temp":272.07,"feels_like":265.33,"temp_min":271.53,"temp_max":272.07,"pressure":992,"humidity":64,"sea_level":992,"grnd_level":996},"visibility":10000,"wind":{"speed":8.23,"deg":360},"clouds":{"all":20},"dt":1797649526,"sys":{"type":1,"id":91,"country":"IS","sunrise":1797679252,"sunset":1797694125},"timezone":0,"id":3416900,"name":"Grímsstaðaholt","cod":200}
