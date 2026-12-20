@@ -1,0 +1,6 @@
+GET http://localhost:8090/api/v3/pet/1797735951200575
+Query: {}
+Status: 200 (5 ms)
+Content-Type: application/json
+Body:
+{"id":1797735951200575,"name":"qa-pet-1797735951200575-v2","photoUrls":[],"tags":[],"status":"sold"}
