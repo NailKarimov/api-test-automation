@@ -1,0 +1,6 @@
+GET http://localhost:8090/api/v3/pet/findByTags?tags=no-such-tag-1797822376375360
+Query: {"tags":"no-such-tag-1797822376375360"}
+Status: 500 (7 ms)
+Content-Type: application/json
+Body:
+{"code":500,"message":"There was an error processing your request. It has been logged (ID: 32c31f57fb072bc4)"}

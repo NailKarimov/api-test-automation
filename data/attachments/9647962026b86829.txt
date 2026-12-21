@@ -1,0 +1,6 @@
+GET http://localhost:8090/api/v3/pet/findByTags?tags=qa-tag-1797822376311136
+Query: {"tags":"qa-tag-1797822376311136"}
+Status: 500 (12 ms)
+Content-Type: application/json
+Body:
+{"code":500,"message":"There was an error processing your request. It has been logged (ID: 9fe2b34153840560)"}
