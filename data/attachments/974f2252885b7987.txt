@@ -1,6 +1,0 @@
-GET http://localhost:8090/api/v3/pet/1797822372127263
-Query: {}
-Status: 500 (24 ms)
-Content-Type: application/json
-Body:
-{"code":500,"message":"There was an error processing your request. It has been logged (ID: 7686aeb32270f841)"}
