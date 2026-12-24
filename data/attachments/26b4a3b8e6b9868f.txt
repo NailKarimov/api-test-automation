@@ -1,6 +1,0 @@
-GET https://petstore3.swagger.io/api/v3/pet/findByStatus?status=available
-Query: {}
-Status: 200 (228 ms)
-Content-Type: application/json
-Body:
-[{"id":9223372036854775806,"category":{"id":1,"name":"Dogs"},"name":"doggie","photoUrls":[],"tags":[],"status":"available"},{"id":9223372036854775807,"category":{"id":1,"name":"Dogs"},"name":"doggie","photoUrls":[],"tags":[],"status":"available"},{"id":-9223372036854775807,"category":{"id":1,"name":"Dogs"},"name":"doggie","photoUrls":[],"tags":[],"status":"available"},{"id":-9223372036854775808,"category":{"id":1,"name":"Dogs"},"name":"doggie","photoUrls":[],"tags":[],"status":"available"},{"id":101,"category":{"id":1,"name":"Dogs"},"name":"Tommy","photoUrls":["https://example.com/dog.jpg"],"tags":[],"status":"available"},{"id":999,"name":"test","photoUrls":[],"tags":[],"status":"available"},{"id":864,"category":{"id":1,"name":"Dogs"},"name":"Freddie","photoUrls":["string"],"tags":[{"id":0,"name":"string"}],"status":"available"},{"id":99,"category":{"id":101,"name":"dogz"},"name":"fido","photoUrls":["http://fido.jpg"],"tags":[{"id":102,"name":"friendly"}],"status":"available"},{"id":15,"category":{"id":1,"name":"Dogs"},"name":"fodi","photoUrls":["http://fido.jpg"],"tags":[{"id":0,"name":"string"}],"status":"available"}]
