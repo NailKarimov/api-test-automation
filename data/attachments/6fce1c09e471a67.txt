@@ -1,7 +1,0 @@
-POST http://localhost:8090/api/v3/pet
-Query: {}
-Request body: {"id":1798081527186824,"name":"qa-pet-1798081527186824","category":{"id":1,"name":"Dogs"},"photoUrls":["https://example.com/photo.png"],"tags":[{"id":1,"name":"qa-tag-1798081527186824"}],"status":"available"}
-Status: 200 (13 ms)
-Content-Type: application/json
-Body:
-{"id":1798081527186824,"category":{"id":1,"name":"Dogs"},"name":"qa-pet-1798081527186824","photoUrls":["https://example.com/photo.png"],"tags":[{"id":1,"name":"qa-tag-1798081527186824"}],"status":"available"}

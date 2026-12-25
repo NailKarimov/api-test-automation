@@ -1,0 +1,6 @@
+GET http://localhost:8090/api/v3/pet/findByTags?tags=qa-tag-1798167939461158
+Query: {"tags":"qa-tag-1798167939461158"}
+Status: 200 (4 ms)
+Content-Type: application/json
+Body:
+[{"id":1798167939461158,"category":{"id":1,"name":"Dogs"},"name":"qa-pet-1798167939461158","photoUrls":["https://example.com/photo.png"],"tags":[{"id":1,"name":"qa-tag-1798167939461158"}],"status":"available"}]
