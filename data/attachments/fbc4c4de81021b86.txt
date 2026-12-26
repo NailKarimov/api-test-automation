@@ -1,7 +1,0 @@
-POST http://localhost:8090/api/v3/pet
-Query: {}
-Request body: {"id":1798167939110154,"name":"qa-pet-1798167939110154","photoUrls":[]}
-Status: 200 (10 ms)
-Content-Type: application/json
-Body:
-{"id":1798167939110154,"name":"qa-pet-1798167939110154","photoUrls":[],"tags":[]}
