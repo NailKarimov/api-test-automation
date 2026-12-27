@@ -1,0 +1,6 @@
+GET https://api.openweathermap.org/data/2.5/forecast?lat=56.9496&lon=24.1052&cnt=2&units=imperial&appid=***
+Query: {"lat":"56.9496","lon":"24.1052","cnt":"2","units":"imperial","appid":"***"}
+Status: 200 (93 ms)
+Content-Type: application/json; charset=utf-8
+Body:
+{"cod":"200","message":0,"cnt":2,"list":[{"dt":1798351200,"main":{"temp":36.91,"feels_like":28.62,"temp_min":36.09,"temp_max":36.91,"pressure":1014,"sea_level":1014,"grnd_level":1012,"humidity":91,"temp_kf":0.46,"dew_point":34.54},"weather":[{"id":804,"main":"Clouds","description":"overcast clouds","icon":"04n"}],"clouds":{"all":100},"wind":{"speed":12.88,"deg":174,"gust":26.11},"visibility":10000,"pop":0,"sys":{"pod":"n"},"dt_txt":"2026-12-27 06:00:00"},{"dt":1798362000,"main":{"temp":37.29,"feels_like":29.37,"temp_min":37.27,"temp_max":37.29,"pressure":1013,"sea_level":1013,"grnd_level":1011,"humidity":85,"temp_kf":0.01,"dew_point":33.21},"weather":[{"id":804,"main":"Clouds","description":"overcast clouds","icon":"04d"}],"clouds":{"all":100},"wind":{"speed":12.19,"deg":164,"gust":25.26},"visibility":10000,"pop":0,"sys":{"pod":"d"},"dt_txt":"2026-12-27 09:00:00"}],"city":{"id":6615326,"name":"Vecrīga","coord":{"lat":56.9496,"lon":24.1052},"country":"LV","population":2000,"timezone":7200,"sunrise":1798354908,"sunset":1798379220}}
