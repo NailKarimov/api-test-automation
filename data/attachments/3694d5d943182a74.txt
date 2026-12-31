@@ -1,0 +1,6 @@
+GET http://localhost:8090/api/v3/pet/1798686347930123
+Query: {}
+Status: 200 (14 ms)
+Content-Type: application/json
+Body:
+{"id":1798686347930123,"category":{"id":1,"name":"Dogs"},"name":"Rīga ☃ \"quotes\" & <tags> 猫","photoUrls":["https://example.com/photo.png"],"tags":[{"id":1,"name":"qa-tag-1798686347930123"}],"status":"available"}
