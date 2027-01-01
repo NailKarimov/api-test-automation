@@ -55,6 +55,7 @@ SOLAR = "#b8780c"
 WIRE = "#4b47c7"
 OK = "#1f7a4d"
 CELL = "#6b3fd4"
+SIGNAL = "#0f6e8c"
 
 
 def font(name: str, size: int) -> ImageFont.FreeTypeFont:
@@ -112,6 +113,29 @@ def battery(draw: ImageDraw.ImageDraw, cx: int, cy: int, h: int, colour: str) ->
     draw.rounded_rectangle([left + 16, full, right - 16, bottom - 16], radius=8, fill=colour)
 
 
+def square_wave(draw: ImageDraw.ImageDraw, cx: int, cy: int, h: int, colour: str) -> None:
+    """The two lines of the bench: a pulse train, and the mark that opens a turn above it."""
+    w = int(h * 1.15)
+    left, right = cx - w // 2, cx + w // 2
+    step = w / 9.0
+    thick = max(5, h // 22)
+
+    # the mark: high for the first stretch of the turn, then down for the rest
+    top, bottom = cy - h // 2, cy - h // 6
+    edge = left + step * 2.4
+    draw.line([(left, top), (edge, top), (edge, bottom), (right, bottom)], fill=colour, width=thick)
+
+    # the pulses underneath
+    top, bottom = cy + h // 6, cy + h // 2
+    points = [(left, bottom)]
+    x, high = left, False
+    while x < right:
+        high = not high
+        points += [(x, top if high else bottom), (min(x + step, right), top if high else bottom)]
+        x += step
+    draw.line(points, fill=colour, width=thick)
+
+
 def card(path: pathlib.Path, *, repo: str, line: str, stats: list[tuple[str, str]], accent: str, mark: str) -> None:
     image = Image.new("RGB", (W, H), BG)
     draw = ImageDraw.Draw(image)
@@ -145,6 +169,8 @@ def card(path: pathlib.Path, *, repo: str, line: str, stats: list[tuple[str, str
         sun(draw, W - 190, 210, 54, accent)
     elif mark == "battery":
         battery(draw, W - 190, 215, 180, accent)
+    elif mark == "signal":
+        square_wave(draw, W - 200, 215, 170, accent)
     else:
         bolt(draw, W - 190, 205, 170, accent)
 
@@ -176,6 +202,14 @@ CARDS = {
         "stats": [("97", "tests on three links"), ("37/37", "planted bugs caught"), ("2.8 kA\u00b7s", "when nobody listens")],
         "accent": CELL,
         "mark": "battery",
+    },
+    "bench-signal": {
+        "repo": "bench-signal-testing",
+        "line": "One specification, three implementations and one test suite that cannot tell which of "
+        "them it is talking to: C, Verilog and VHDL against the same reference model.",
+        "stats": [("143", "checks in CI"), ("30/30", "planted bugs caught"), ("3", "languages, one suite")],
+        "accent": SIGNAL,
+        "mark": "signal",
     },
     "solar-inverter": {
         "repo": "solar-inverter-testing",
