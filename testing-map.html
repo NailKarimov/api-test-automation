@@ -142,8 +142,8 @@ table.map tr.on th { color: var(--accent); font-weight: 700; }
     <p class="lead" lang="en">Which kinds of testing the portfolio covers, against which standard, where the code is and where the report is. Click a type of testing for details with links below.</p>
     <div class="facts">
       <span><b id="f-types"></b><span lang="ru">видов тестирования</span><span lang="en">types of testing</span></span>
-      <span><b>6</b><span lang="ru">языков</span><span lang="en">languages</span></span>
-      <span><b>18</b><span lang="ru">репозиториев с тестами в CI</span><span lang="en">repositories with tests in CI</span></span>
+      <span><b>9</b><span lang="ru">языков</span><span lang="en">languages</span></span>
+      <span><b>19</b><span lang="ru">репозиториев с тестами в CI</span><span lang="en">repositories with tests in CI</span></span>
     </div>
   </section>
 
@@ -178,7 +178,7 @@ const REPOS = [
   ['api-protocols-testing', 'ts'], ['ai-api-testing', 'ts'], ['ui-e2e-testing', 'ts'], ['web-quality-audit', 'ts'],
   ['python-testing', 'py'], ['java-testing', 'java'], ['dotnet-testing', 'cs'], ['go-testing', 'go'], ['android-testing', 'kt'],
   ['solar-inverter-testing', 'py'], ['ev-charging-testing', 'py'], ['solar-surplus-charging', 'py'],
-  ['battery-can-testing', 'py'], ['verified-modbus-codec', 'py'],
+  ['battery-can-testing', 'py'], ['verified-modbus-codec', 'py'], ['bench-signal-testing', 'hdl'],
 ];
 const R = (name) => REPOS.findIndex((r) => r[0] === name);
 const T = [
@@ -211,12 +211,15 @@ const T = [
   ['twin', 'rel', ['Сверка двух реализаций', 'Cross-implementation checking'], '—', ['solar-inverter-testing', 'ev-charging-testing', 'solar-surplus-charging', 'battery-can-testing'], 'the page JavaScript replayed against Python, decision by decision', 'CI step summary'],
   ['chaos', 'rel', ['Chaos и устойчивость', 'Chaos and resilience'], 'Principles of Chaos Engineering', ['microservices-testing', 'go-testing'], 'container faults, fault-injecting proxy, circuit breaker', 'Allure, coverage'],
   ['conc', 'rel', ['Конкурентность и гонки', 'Concurrency and races'], '—', ['python-testing', 'java-testing', 'dotnet-testing', 'go-testing', 'ledger-api-testing'], 'parallel requests, -race', 'CI'],
+  ['timing', 'func', ['Тайминг цифровых сигналов', 'Digital signal timing'], 'the bench specification: 720 pulses a turn, a 14-pulse mark, ±0.5 % over a turn', ['bench-signal-testing'], 'a Python reference model as the oracle, measurements on the two output lines only', 'CI per level, visual page'],
+  ['hdl', 'func', ['Языки описания аппаратуры', 'Hardware description languages'], 'IEEE 1364 (Verilog), IEEE 1076 (VHDL)', ['bench-signal-testing'], 'one cocotb testbench over fourteen builds, Icarus Verilog and GHDL', '52 runs in about a minute'],
+  ['sanitize', 'rel', ['Память и неопределённое поведение', 'Memory and undefined behaviour'], '—', ['bench-signal-testing'], 'gcc -O2 -Werror -Wconversion, then the same tests under the address and undefined-behaviour sanitizers', 'both builds on every push'],
   ['proof', 'rel', ['Формальная верификация', 'Formal verification'], 'CRC-16/MODBUS and the RTU frame of Modbus over Serial Line', ['verified-modbus-codec'], 'AnTT proofs for every input, a slow independent kernel, pymodbus as a second opinion', 'visual page, proofs checked in CI'],
   ['migrate', 'rel', ['Переписывание старых тестов', 'Rewriting an old test suite'], '—', ['verified-modbus-codec'], 'planted bugs run against the old and the new suite, Hypothesis rules', 'mutants/rewrite.md'],
   ['mut', 'rel', ['Мутационная проверка тестов', 'Mutation checks of the tests'], '—', REPOS.map((r) => r[0]).filter((n) => n !== 'web-quality-audit'), 'planted-bug scripts', 'mutants/result.md'],
 ];
 const GROUPS = [['all', 'Все', 'All'], ['func', 'Функциональное', 'Functional'], ['ui', 'UI и мобильное', 'UI and mobile'], ['nf', 'Нефункциональное', 'Non-functional'], ['rel', 'Надёжность', 'Reliability']];
-const LANGS = [['all', 'Все языки', 'All languages'], ['ts', 'TypeScript', 'TypeScript'], ['py', 'Python', 'Python'], ['java', 'Java', 'Java'], ['cs', 'C#', 'C#'], ['go', 'Go', 'Go'], ['kt', 'Kotlin', 'Kotlin']];
+const LANGS = [['all', 'Все языки', 'All languages'], ['ts', 'TypeScript', 'TypeScript'], ['py', 'Python', 'Python'], ['java', 'Java', 'Java'], ['cs', 'C#', 'C#'], ['go', 'Go', 'Go'], ['kt', 'Kotlin', 'Kotlin'], ['hdl', 'C, Verilog, VHDL', 'C, Verilog, VHDL']];
 const PAGES = { 'web-quality-audit': 'https://nailkarimov.github.io/web-quality-audit/' };
 const pages = (n) => PAGES[n] || `https://nailkarimov.github.io/${n}/`;
 
