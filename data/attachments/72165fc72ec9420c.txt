@@ -1,6 +1,0 @@
-GET https://api.openweathermap.org/data/2.5/weather?lat=0&lon=180&appid=***
-Query: {"lat":"0","lon":"180","appid":"***"}
-Status: 200 (31 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"coord":{"lon":180,"lat":0},"weather":[{"id":802,"main":"Clouds","description":"scattered clouds","icon":"03d"}],"base":"stations","main":{"temp":302.25,"feels_like":307.09,"temp_min":302.25,"temp_max":302.25,"pressure":1013,"humidity":75,"sea_level":1013,"grnd_level":1013},"visibility":10000,"wind":{"speed":4,"deg":80,"gust":4.31},"clouds":{"all":48},"dt":1798829083,"sys":{"sunrise":1798826390,"sunset":1798870023},"timezone":43200,"id":0,"name":"","cod":200}
